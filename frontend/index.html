@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>AI Chat</title>
+<link rel="stylesheet" href="style.css">
+<!-- Markdown rendering + code highlighting -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/marked/11.1.1/marked.min.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+</head>
+<body>
+
+  <!-- LOGIN SCREEN -->
+  <div id="loginScreen" class="login-screen">
+    <div class="login-box">
+      <h2>Login</h2>
+      <input type="text" id="loginUser" placeholder="Username">
+      <input type="password" id="loginPass" placeholder="Password">
+      <button id="loginBtn">Login</button>
+      <p class="login-hint">Any username/password works (demo auth)</p>
+    </div>
+  </div>
+
+  <!-- MAIN APP -->
+  <div id="appScreen" class="app-screen hidden">
+    <div class="sidebar">
+      <button id="newChatBtn" class="new-chat-btn">+ New Chat</button>
+      <div id="conversationList" class="conversation-list"></div>
+      <button id="logoutBtn" class="logout-btn">Logout</button>
+    </div>
+
+    <div class="chat-container">
+      <div class="chat-header">
+        <h2 id="chatTitle">AI Chat</h2>
+      </div>
+
+      <div id="chatWindow" class="chat-window"></div>
+
+      <div id="loadingIndicator" class="loading hidden">AI is typing...</div>
+
+      <div class="input-area">
+        <input type="text" id="userInput" placeholder="Type your message..." autocomplete="off">
+        <button id="sendBtn">Send</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
